@@ -1,3 +1,1 @@
-This is the greatest shitpost.
-
-Copyright Huskydog9988 2019
+This is the greatest shitpost in history.
